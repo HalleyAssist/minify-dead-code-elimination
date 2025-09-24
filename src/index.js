@@ -433,8 +433,9 @@ module.exports = ({ types: t, traverse }) => {
 
               const isReplacementObj =
                 isObj(replacement) || some(replacement, isObj);
+              const isReplacementConstant = t.isLiteral(replacement) && !isReplacementObj;
 
-              if (!sharesRoot || (isReplacementObj && mayLoop)) {
+              if (!sharesRoot || (!isReplacementConstant && mayLoop)) {
                 continue;
               }
 
