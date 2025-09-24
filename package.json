@@ -9,7 +9,7 @@
   "bugs": "https://github.com/babel/minify/issues",
   "license": "MIT",
   "author": "amasad",
-  "main": "lib/index.js",
+  "main": "src/index.js",
   "repository": "https://github.com/babel/minify/tree/master/packages/babel-plugin-minify-dead-code-elimination",
   "dependencies": {
     "babel-helper-evaluate-path": "^0.5.0",
